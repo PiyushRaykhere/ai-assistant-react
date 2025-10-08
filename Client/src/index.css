@@ -1,0 +1,45 @@
+
+.scrollbar-dark::-webkit-scrollbar {
+    width: 6px;
+  }
+  
+  .scrollbar-dark::-webkit-scrollbar-track {
+    background: #1f2937; 
+  }
+  
+  .scrollbar-dark::-webkit-scrollbar-thumb {
+    background: #4B5563;
+    border-radius: 10px;
+  }
+  
+  .scrollbar-dark::-webkit-scrollbar-thumb:hover {
+    background: #6B7280;
+  }
+  
+  /* Subtle hover effect for messages */
+  .message-hover {
+    transition: transform 0.2s;
+  }
+  
+  .message-hover:hover {
+    transform: translateY(-1px);
+  }
+  
+  /* Gradient animations */
+  @keyframes gradientShift {
+    0% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+    100% {
+      background-position: 0% 50%;
+    }
+  }
+  
+  .animated-gradient {
+    background: linear-gradient(270deg, #111827, #1F2937, #111827);
+    background-size: 600% 600%;
+    animation: gradientShift 15s ease infinite;
+  }
